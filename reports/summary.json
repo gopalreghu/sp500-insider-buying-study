@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "events": 3447,
+    "ceo_cfo": 715,
+    "cluster": 1025,
+    "big": 700,
+    "companies": 411,
+    "ceo_cfo_sales": 14312,
+    "first_filing": "2016-01-04",
+    "last_filing": "2026-09-30",
+    "price_days": 2898,
+    "tickers_with_prices": 505
+  },
+  "strategy_all": {
+    "start": "2016-01-08",
+    "end": "2026-12-07",
+    "years": 10.91,
+    "growth_of_10000": {
+      "strategy": 54283.0,
+      "SPY": 44190.0,
+      "equal_weight_sp500": 49165.0
+    },
+    "annual_return_pct": {
+      "strategy": 16.77,
+      "SPY": 14.59,
+      "equal_weight_sp500": 15.71
+    },
+    "annual_volatility_pct": {
+      "strategy": 19.91,
+      "SPY": 17.79,
+      "equal_weight_sp500": 18.02
+    },
+    "avg_stocks_held": 91.1,
+    "share_of_days_holding_spy_only_pct": 0.0,
+    "monthly_excess_vs_SPY": {
+      "mean_pct": 0.195,
+      "se_pct": 0.188,
+      "t": 1.04,
+      "months": 132,
+      "annualized_pct": 2.36
+    },
+    "monthly_excess_vs_equal_weight_sp500": {
+      "mean_pct": 0.102,
+      "se_pct": 0.08,
+      "t": 1.27,
+      "months": 132,
+      "annualized_pct": 1.23
+    }
+  },
+  "strategy_ceo_cfo": {
+    "start": "2016-01-07",
+    "end": "2026-12-07",
+    "years": 10.92,
+    "growth_of_10000": {
+      "strategy": 66749.0,
+      "SPY": 43130.0,
+      "equal_weight_sp500": 47969.0
+    },
+    "annual_return_pct": {
+      "strategy": 18.99,
+      "SPY": 14.33,
+      "equal_weight_sp500": 15.45
+    },
+    "annual_volatility_pct": {
+      "strategy": 21.12,
+      "SPY": 17.8,
+      "equal_weight_sp500": 18.04
+    },
+    "avg_stocks_held": 20.6,
+    "share_of_days_holding_spy_only_pct": 0.1,
+    "monthly_excess_vs_SPY": {
+      "mean_pct": 0.382,
+      "se_pct": 0.262,
+      "t": 1.46,
+      "months": 132,
+      "annualized_pct": 4.69
+    },
+    "monthly_excess_vs_equal_weight_sp500": {
+      "mean_pct": 0.29,
+      "se_pct": 0.194,
+      "t": 1.5,
+      "months": 132,
+      "annualized_pct": 3.53
+    }
+  }
+}

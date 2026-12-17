@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Yahoo prices may not be redistributed: download them yourself (scripts/download_data.py prices)
+data/raw/prices.zip
+data/raw/prices/
+data/raw/sec/
